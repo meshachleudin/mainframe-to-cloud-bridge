@@ -1,0 +1,9 @@
+2026-05-31 13:45:16,008 [INFO] === COBOL Batch Monitor starting ===
+2026-05-31 13:45:16,009 [INFO] Parsed 10 job records from sample_data/sample_spool.log
+2026-05-31 13:45:16,009 [WARNING] 3 job(s) breached SLA of 300s
+2026-05-31 13:45:16,177 [ERROR] Slack alert failed: 404 Client Error: Not Found for url: https://hooks.slack.com/services/YOUR/WEBHOOK/URL
+2026-05-31 13:45:16,296 [ERROR] Slack alert failed: 404 Client Error: Not Found for url: https://hooks.slack.com/services/YOUR/WEBHOOK/URL
+2026-05-31 13:45:16,424 [ERROR] Slack alert failed: 404 Client Error: Not Found for url: https://hooks.slack.com/services/YOUR/WEBHOOK/URL
+2026-05-31 13:45:16,551 [ERROR] Slack alert failed: 404 Client Error: Not Found for url: https://hooks.slack.com/services/YOUR/WEBHOOK/URL
+2026-05-31 13:45:16,680 [ERROR] Slack alert failed: 404 Client Error: Not Found for url: https://hooks.slack.com/services/YOUR/WEBHOOK/URL
+2026-05-31 13:45:16,682 [INFO] Alert report written to logs/report.json

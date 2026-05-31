@@ -1,0 +1,13 @@
+{
+  "_comment": "Copy this file to config.json and fill in your real values. Never commit config.json to Git.",
+  "spool_log_path": "sample_data/sample_spool.log",
+  "sla_seconds": 300,
+  "slack_webhook_url": "https://hooks.slack.com/services/YOUR/WEBHOOK/URL",
+  "email_alerts_enabled": false,
+  "email_from": "monitor@yourdomain.com",
+  "email_to": "oncall@yourdomain.com",
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 587,
+  "smtp_user": "your_gmail@gmail.com",
+  "smtp_password": "YOUR_APP_PASSWORD"
+}

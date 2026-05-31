@@ -1,0 +1,47 @@
+[
+  {
+    "job_number": "00006",
+    "job_name": "INVUPDT",
+    "step": "STEP020",
+    "return_code": 8,
+    "status": "ERROR",
+    "elapsed_seconds": 200,
+    "timestamp": "2026-05-31T12:45:16.009275"
+  },
+  {
+    "job_number": "00009",
+    "job_name": "RPTGEN",
+    "step": "STEP020",
+    "return_code": 12,
+    "status": "SEVERE",
+    "elapsed_seconds": 77,
+    "timestamp": "2026-05-31T12:45:16.009286"
+  },
+  {
+    "job_number": "00003",
+    "job_name": "GLCLOSE",
+    "step": "STEP010",
+    "return_code": 0,
+    "status": "SUCCESS",
+    "elapsed_seconds": 310,
+    "timestamp": "2026-05-31T12:45:16.009263"
+  },
+  {
+    "job_number": "00007",
+    "job_name": "CUSTMNT",
+    "step": "STEP010",
+    "return_code": 0,
+    "status": "SUCCESS",
+    "elapsed_seconds": 560,
+    "timestamp": "2026-05-31T12:45:16.009279"
+  },
+  {
+    "job_number": "00010",
+    "job_name": "ARCHIVEJ",
+    "step": "STEP010",
+    "return_code": 0,
+    "status": "SUCCESS",
+    "elapsed_seconds": 400,
+    "timestamp": "2026-05-31T12:45:16.009290"
+  }
+]
